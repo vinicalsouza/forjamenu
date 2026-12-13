@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ForjaMenu — Cardápio Digital com Pedido no WhatsApp</title>
+<meta name="description" content="Monte o cardápio digital do seu restaurante, lanchonete ou pizzaria e receba pedidos prontos no WhatsApp. Sem mensalidade, sem servidor, funciona offline.">
+<meta name="theme-color" content="#9a4a06">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="assets/icons/icon-192.png" type="image/png">
+<link rel="stylesheet" href="css/styles.css">
+<link rel="stylesheet" href="css/print.css" media="print">
+</head>
+<body>
+<a class="skip" href="#conteudo">Pular para o conteúdo</a>
+<header class="app-header">
+  <img src="assets/logo-forja.svg" alt="" width="36" height="36">
+  <div>
+    <p class="app-name">ForjaMenu</p>
+    <p class="app-sub">Cardápio digital com pedido no WhatsApp</p>
+  </div>
+</header>
+<nav class="tabs" aria-label="Telas do aplicativo">
+  <button type="button" data-screen="home" aria-current="page">Início</button>
+  <button type="button" data-screen="business">Meu negócio</button>
+  <button type="button" data-screen="editor">Cardápio</button>
+  <button type="button" data-screen="share">Página do cardápio</button>
+  <button type="button" data-screen="backup">Backup</button>
+</nav>
+<main id="conteudo">
+  <section id="screen-home" aria-labelledby="h-home">
+    <h1 id="h-home">Início</h1>
+    <div id="home-root"></div>
+  </section>
+  <section id="screen-business" aria-labelledby="h-business" hidden>
+    <h1 id="h-business">Meu negócio</h1>
+    <div id="business-root"></div>
+    <div id="branding-slot"></div>
+  </section>
+  <section id="screen-editor" aria-labelledby="h-editor" hidden>
+    <h1 id="h-editor">Cardápio</h1>
+    <div id="multimenu-slot"></div>
+    <div id="editor-root"></div>
+  </section>
+  <section id="screen-share" aria-labelledby="h-share" hidden>
+    <h1 id="h-share">Página do cardápio</h1>
+    <div id="share-root"></div>
+    <div id="qr-slot"></div>
+  </section>
+  <section id="screen-backup" aria-labelledby="h-backup" hidden>
+    <h1 id="h-backup">Backup dos dados</h1>
+    <div id="backup-root"></div>
+  </section>
+</main>
+<footer class="app-footer">
+  <p>ForjaMenu — Forja Tech. Seus dados ficam neste aparelho, nada é enviado para servidores.</p>
+  <p id="edition-note"></p>
+</footer>
+<script type="module" src="js/core/ui.js"></script>
+</body>
+</html>
